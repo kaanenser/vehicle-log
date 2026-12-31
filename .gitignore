@@ -1,0 +1,9 @@
+# Real records (names, plates) must never be pushed to GitHub
+data/
+*.db
+*.db-journal
+*.xlsx
+
+.venv/
+__pycache__/
+*.pyc
